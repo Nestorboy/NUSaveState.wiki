@@ -1,4 +1,4 @@
-## NUSaveState Callbacks
+## Callbacks
 
 The 'Callback Reciever' recieves custom events from the NUSaveState behaviour in order for you to use the events to initialize and update your scripts accordingly.
 
@@ -11,3 +11,31 @@ The 'Callback Reciever' recieves custom events from the NUSaveState behaviour in
 | _SSPostSave | Called after saving the data and the user has switched out of the last data avatar. |
 | _SSPostLoad | Called after loading the data and the user has switched out of the last data avatar. |
 | _SSProgress | Called every frame when the variable called "Progress" has been update. |
+
+## Data Instructions
+
+| Type | Bits |
+| --- | --- |
+| int | 32 |
+| uint | 32 |
+| long | 64 |
+| ulong | 64 |
+| short | 16 |
+| ushort | 16 |
+| byte | 8 |
+| sbyte | 8 |
+| char | 16 |
+| float | 32 |
+| double | 64 |
+| decimal | 128 |
+| bool | 1 |
+| Vector2 | 64 |
+| Vector3 | 96 |
+| Vector4 | 128 |
+| Vector2Int | 64 |
+| Vector3Int | 96 |
+| Quaternion | 128 |
+| Color | 128 |
+| Color32 | 32 |
+
+## Extra Notes
