@@ -42,4 +42,5 @@ The 'Callback Reciever' recieves custom events from the NUSaveState behaviour in
 * Each data avatar is used to store up to 32 bytes or 256 bits in their parameters.
 * It takes roughly 22 frames to write to all of the parameters, but reading is pretty much instant.
 * Since the velocity parameters are used to write data, it is incredibly important that the player is not able to move whilst saving.
+* Booleans are a special case as they're all appended at the end of all the data so that multiple can be packed into the same byte(s) without having to shift every other byte by individual bits.
 * Mods which prevent or change the behaviour of stations will most likely prevent the user from saving.
